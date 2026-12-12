@@ -1,0 +1,36 @@
+{
+  "aspects": {
+    "PROD": "Chất lượng sản phẩm",
+    "SHIP": "Giao hàng & thời gian",
+    "PACK": "Đóng gói & tình trạng khi nhận",
+    "SELL": "Người bán & CSKH",
+    "REFUND": "Hoàn tiền & đổi trả",
+    "DESC": "Không đúng mô tả / giao sai",
+    "MISS": "Giao thiếu sản phẩm"
+  },
+  "aspect_thresholds": {
+    "PROD": 0.7,
+    "SHIP": 0.65,
+    "PACK": 0.6,
+    "SELL": 0.75,
+    "REFUND": 0.25,
+    "DESC": 0.7,
+    "MISS": 0.5
+  },
+  "sentiment_labels": {
+    "POS": "Tích cực",
+    "NEG": "Tiêu cực",
+    "NEU": "Trung tính",
+    "MIX": "Trái chiều"
+  },
+  "sentiment_model": "LR + đặc trưng mô hình số sao",
+  "n_labeled": 600,
+  "label_source": "600 review lấy đều theo số sao, gán nhãn thủ công theo nội dung (Claude gán, sinh viên duyệt)",
+  "test_metrics": {
+    "sentiment_macro_f1": 0.722110652771747,
+    "sentiment_accuracy": 0.88,
+    "aspect_micro_f1": 0.8251121076233184,
+    "aspect_macro_f1": 0.8092060130293869,
+    "absa_accuracy": 0.9285714285714286
+  }
+}

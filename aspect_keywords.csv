@@ -1,0 +1,106 @@
+aspect,label,term,score
+PROD,Chất lượng sản phẩm,defeito,0.03612302159796987
+PROD,Chất lượng sản phẩm,qualidade,0.03548022014836458
+PROD,Chất lượng sản phẩm,nao gostei,0.0316173604699555
+PROD,Chất lượng sản phẩm,produto,0.02518584035898918
+PROD,Chất lượng sản phẩm,ruim,0.024550107875541873
+PROD,Chất lượng sản phẩm,achei,0.021917959694093183
+PROD,Chất lượng sản phẩm,veio defeito,0.019592419279129414
+PROD,Chất lượng sản phẩm,material,0.018936922094492728
+PROD,Chất lượng sản phẩm,veio,0.018432532723708636
+PROD,Chất lượng sản phẩm,funciona,0.017717800828954796
+PROD,Chất lượng sản phẩm,gostei,0.01771446666128986
+PROD,Chất lượng sản phẩm,nao funciona,0.016144801261184408
+PROD,Chất lượng sản phẩm,pessima,0.015874703070970064
+PROD,Chất lượng sản phẩm,pessimo,0.015609917114352176
+PROD,Chất lượng sản phẩm,pessima qualidade,0.01521932478403478
+SHIP,Giao hàng & thời gian,ainda,0.047275496121876814
+SHIP,Giao hàng & thời gian,ainda nao,0.03968974494337512
+SHIP,Giao hàng & thời gian,nao recebi,0.03857482193017984
+SHIP,Giao hàng & thời gian,recebi,0.029394814447049354
+SHIP,Giao hàng & thời gian,entregue,0.026737955324625605
+SHIP,Giao hàng & thời gian,nao entregue,0.02671091727870416
+SHIP,Giao hàng & thời gian,nao chegou,0.02449060862830528
+SHIP,Giao hàng & thời gian,entrega,0.024284047023666374
+SHIP,Giao hàng & thời gian,recebi produto,0.023946389952506923
+SHIP,Giao hàng & thời gian,correios,0.021269512969757872
+SHIP,Giao hàng & thời gian,produto nao,0.02042291231889424
+SHIP,Giao hàng & thời gian,dia,0.017982429873252534
+SHIP,Giao hàng & thời gian,frete,0.01760734181715836
+SHIP,Giao hàng & thời gian,demorou,0.01719709210149623
+SHIP,Giao hàng & thời gian,demora,0.014341166002764796
+PACK,Đóng gói & tình trạng khi nhận,embalagem,0.09828637508071592
+PACK,Đóng gói & tình trạng khi nhận,caixa,0.0930834887943091
+PACK,Đóng gói & tình trạng khi nhận,veio,0.06202811034227066
+PACK,Đóng gói & tình trạng khi nhận,quebrado,0.027426822550036475
+PACK,Đóng gói & tình trạng khi nhận,amassada,0.02634742701791949
+PACK,Đóng gói & tình trạng khi nhận,produto veio,0.025911841556542387
+PACK,Đóng gói & tình trạng khi nhận,amassado,0.02290287348330533
+PACK,Đóng gói & tình trạng khi nhận,embalado,0.0199249860456758
+PACK,Đóng gói & tình trạng khi nhận,porem,0.01833709703232353
+PACK,Đóng gói & tình trạng khi nhận,danificado,0.018015044313105227
+PACK,Đóng gói & tình trạng khi nhận,veio quebrado,0.01651898050010514
+PACK,Đóng gói & tình trạng khi nhận,sem,0.015521296489754918
+PACK,Đóng gói & tình trạng khi nhận,mal,0.015177624890797704
+PACK,Đóng gói & tình trạng khi nhận,avariado,0.013475321265902956
+PACK,Đóng gói & tình trạng khi nhận,caixas,0.01257001931989673
+SELL,Người bán & CSKH,loja,0.04291029644662876
+SELL,Người bán & CSKH,lannister,0.03804995242916939
+SELL,Người bán & CSKH,contato,0.0344964608647276
+SELL,Người bán & CSKH,resposta,0.024705050895743083
+SELL,Người bán & CSKH,empresa,0.023986936145313317
+SELL,Người bán & CSKH,retorno,0.021692911255792507
+SELL,Người bán & CSKH,comprei,0.016834694715056234
+SELL,Người bán & CSKH,nem,0.013011547893147353
+SELL,Người bán & CSKH,agora,0.012631914900935175
+SELL,Người bán & CSKH,problema,0.011570118100947631
+SELL,Người bán & CSKH,vendedor,0.011453250165722066
+SELL,Người bán & CSKH,cliente,0.010922904764622054
+SELL,Người bán & CSKH,lojas,0.0104742007662821
+SELL,Người bán & CSKH,produto nao,0.010244040753127908
+SELL,Người bán & CSKH,site,0.00976976929770027
+REFUND,Hoàn tiền & đổi trả,troca,0.043096458676176695
+REFUND,Hoàn tiền & đổi trả,devolucao,0.04008300053848913
+REFUND,Hoàn tiền & đổi trả,quero,0.037741004191524874
+REFUND,Hoàn tiền & đổi trả,dinheiro,0.034482705109242485
+REFUND,Hoàn tiền & đổi trả,devolver,0.031053746400742693
+REFUND,Hoàn tiền & đổi trả,trocar,0.02802590481142885
+REFUND,Hoàn tiền & đổi trả,cancelamento,0.024120541646354788
+REFUND,Hoàn tiền & đổi trả,volta,0.022008677635216835
+REFUND,Hoàn tiền & đổi trả,dinheiro volta,0.021612233833627353
+REFUND,Hoàn tiền & đổi trả,solicitei,0.02068544456345774
+REFUND,Hoàn tiền & đổi trả,compra,0.017689173581262083
+REFUND,Hoàn tiền & đổi trả,pedido,0.016571050839475913
+REFUND,Hoàn tiền & đổi trả,cancelar,0.016486307996458133
+REFUND,Hoàn tiền & đổi trả,veio,0.016048633358743368
+REFUND,Hoàn tiền & đổi trả,valor,0.015908224650765728
+DESC,Không đúng mô tả / giao sai,veio,0.05379440952609493
+DESC,Không đúng mô tả / giao sai,foto,0.045787550200675896
+DESC,Không đúng mô tả / giao sai,diferente,0.041316340224961105
+DESC,Không đúng mô tả / giao sai,errado,0.03711376729955563
+DESC,Không đúng mô tả / giao sai,original,0.0332888958886319
+DESC,Không đúng mô tả / giao sai,cor,0.02654087276119934
+DESC,Không đúng mô tả / giao sai,modelo,0.019601532937934468
+DESC,Không đúng mô tả / giao sai,descricao,0.01876736422805649
+DESC,Không đúng mô tả / giao sai,anuncio,0.01818173271781003
+DESC,Không đúng mô tả / giao sai,outro,0.01726422064332497
+DESC,Không đúng mô tả / giao sai,produto veio,0.016601010425192648
+DESC,Không đúng mô tả / giao sai,pedi,0.016032107754223528
+DESC,Không đúng mô tả / giao sai,comprei,0.015700606091182727
+DESC,Không đúng mô tả / giao sai,errada,0.01483452663697858
+DESC,Không đúng mô tả / giao sai,veio errado,0.014109715707939102
+MISS,Giao thiếu sản phẩm,comprei,0.0658173138479126
+MISS,Giao thiếu sản phẩm,apenas,0.043123000067321546
+MISS,Giao thiếu sản phẩm,recebi,0.03774766531090826
+MISS,Giao thiếu sản phẩm,veio,0.036589836312713106
+MISS,Giao thiếu sản phẩm,dois,0.032307350459218745
+MISS,Giao thiếu sản phẩm,faltando,0.02923768063031054
+MISS,Giao thiếu sản phẩm,falta,0.026876831420287843
+MISS,Giao thiếu sản phẩm,produtos,0.025308952293637176
+MISS,Giao thiếu sản phẩm,faltou,0.025032936244298507
+MISS,Giao thiếu sản phẩm,somente,0.02355290598834633
+MISS,Giao thiếu sản phẩm,nao veio,0.023375309374536628
+MISS,Giao thiếu sản phẩm,duas,0.022500737354326738
+MISS,Giao thiếu sản phẩm,recebi apenas,0.022418215795624113
+MISS,Giao thiếu sản phẩm,unidades,0.022268491515085292
+MISS,Giao thiếu sản phẩm,comprei dois,0.017801279581759137

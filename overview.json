@@ -1,0 +1,9 @@
+{
+  "n_reviews_total": 99224,
+  "n_reviews_text": 40482,
+  "avg_star": 4.08642062404257,
+  "pct_negative_text": 33.40744034385653,
+  "pct_mixed_text": 7.9245096586137045,
+  "pct_mismatch": 6.788202163924708,
+  "top_neg_aspect": "Giao hàng & thời gian"
+}

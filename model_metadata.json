@@ -1,0 +1,135 @@
+{
+  "project": "Olist - phân loại mức độ hài lòng từ review tiếng Bồ Đào Nha (3 lớp)",
+  "label_definition": "0 = Rất không hài lòng (1-2 sao), 1 = Không hài lòng (3 sao), 2 = Hài lòng (4-5 sao)",
+  "selection_metric": "Macro-F1 (3-fold CV trên train)",
+  "strip_accents": "unicode",
+  "balance_strategy": "class_weight",
+  "balance_strategy_vi": "class_weight='balanced'",
+  "final_model": "LogisticRegression",
+  "best_params": {
+    "clf__C": "0.3",
+    "tfidf__min_df": "2",
+    "tfidf__ngram_range": "(1, 2)"
+  },
+  "score_type": "proba",
+  "n_raw_reviews": 99224,
+  "n_clean": 40482,
+  "n_train": 32385,
+  "n_test": 8097,
+  "class_share_clean": {
+    "Rất không hài lòng": 0.2654760140309273,
+    "Không hài lòng": 0.08690282100686725,
+    "Hài lòng": 0.6476211649622055
+  },
+  "time_split_cutoff": "2018-06-01",
+  "n_time_train": 32187,
+  "n_time_test": 8295,
+  "cv_train": {
+    "Accuracy": 0.802593793422881,
+    "Macro_Precision": 0.6548846102983727,
+    "Macro_Recall": 0.6807722889582295,
+    "Macro_F1": 0.6614527313171208,
+    "Weighted_F1": 0.8189432913786661,
+    "PR_AUC_OvR": 0.676686536181462,
+    "ROC_AUC_OvR": 0.8783799565984992,
+    "Train_time_s": 4.557659864425659,
+    "Predict_time_s": 0.4284627437591553
+  },
+  "cv_train_std": {
+    "Accuracy": 0.005673497729609068,
+    "Macro_Precision": 0.0011790479602584631,
+    "Macro_Recall": 0.002860889180642916,
+    "Macro_F1": 0.0017234733302098405,
+    "Weighted_F1": 0.0035589795769048888,
+    "PR_AUC_OvR": 0.001202449024679907,
+    "ROC_AUC_OvR": 0.0018390741274583891,
+    "Train_time_s": 1.3526643249694292,
+    "Predict_time_s": 0.12351713039659817
+  },
+  "cv_macro_f1_before_tuning": 0.6614527313171208,
+  "cv_macro_f1_after_tuning": 0.6655607198330967,
+  "test_random": {
+    "Accuracy": 0.7936272693590218,
+    "Macro_Precision": 0.6615246216493343,
+    "Macro_Recall": 0.6970488337079238,
+    "Macro_F1": 0.6677576264587258,
+    "Weighted_F1": 0.8145689380442642,
+    "PR_AUC_OvR": 0.6824424041509037,
+    "ROC_AUC_OvR": 0.8874419271504802
+  },
+  "test_baseline": {
+    "Accuracy": 0.5003087563295048,
+    "Macro_Precision": 0.33108587645367704,
+    "Macro_Recall": 0.3311290203717054,
+    "Macro_F1": 0.33108731000150143,
+    "Weighted_F1": 0.49873021897289277,
+    "PR_AUC_OvR": 0.33327317508754145,
+    "ROC_AUC_OvR": 0.49896019589336177
+  },
+  "test_time_based": {
+    "Accuracy": 0.7909584086799276,
+    "Macro_Precision": 0.6454632551782368,
+    "Macro_Recall": 0.6862464611747638,
+    "Macro_F1": 0.6527888641693781,
+    "Weighted_F1": 0.8155444366398537,
+    "PR_AUC_OvR": 0.6706489046265988,
+    "ROC_AUC_OvR": 0.8858526656098112
+  },
+  "test_bootstrap_ci95": {
+    "Accuracy": [
+      0.7843645794738792,
+      0.8025225392120539
+    ],
+    "Macro_Precision": [
+      0.651035958608395,
+      0.6718037764728211
+    ],
+    "Macro_Recall": [
+      0.682104474659213,
+      0.7109501307672381
+    ],
+    "Macro_F1": [
+      0.6557291031006109,
+      0.6793311652954381
+    ],
+    "Weighted_F1": [
+      0.8062338543902166,
+      0.8228897555155309
+    ],
+    "PR_AUC_OvR": [
+      0.6730620571749393,
+      0.6931864289670251
+    ],
+    "ROC_AUC_OvR": [
+      0.8804606125471603,
+      0.8945440060883771
+    ]
+  },
+  "test_dup_with_train_pct": 18.957638631591948,
+  "hf_comparison": [
+    {
+      "Hệ thống": "LogisticRegression (tự huấn luyện)",
+      "n": 1000,
+      "Accuracy": 0.81,
+      "Macro_Precision": 0.6793625807228111,
+      "Macro_Recall": 0.7139376183094104,
+      "Macro_F1": 0.6863693663798327,
+      "Weighted_F1": 0.8272098858159372,
+      "PR_AUC_OvR": 0.6838705028169247,
+      "ROC_AUC_OvR": 0.8858134841647528
+    },
+    {
+      "Hệ thống": "XLM-RoBERTa có sẵn (không huấn luyện lại)",
+      "n": 1000,
+      "Accuracy": 0.709,
+      "Macro_Precision": 0.584591179182316,
+      "Macro_Recall": 0.5880367264539172,
+      "Macro_F1": 0.5708947807507474,
+      "Weighted_F1": 0.7469752789838807,
+      "PR_AUC_OvR": 0.6035821502492208,
+      "ROC_AUC_OvR": 0.8250106439984414
+    }
+  ],
+  "sklearn_version": "1.6.1",
+  "saved_at": "2026-12-12 19:24:42"
+}

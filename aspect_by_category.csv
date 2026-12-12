@@ -1,0 +1,85 @@
+category,aspect,label,neg_rate,n_reviews
+bed_bath_table,PROD,Chất lượng sản phẩm,9.570173355497506,4211
+bed_bath_table,SHIP,Giao hàng & thời gian,14.153407741629067,4211
+bed_bath_table,PACK,Đóng gói & tình trạng khi nhận,0.6886725243410117,4211
+bed_bath_table,SELL,Người bán & CSKH,5.818095464260271,4211
+bed_bath_table,REFUND,Hoàn tiền & đổi trả,3.7520778912372355,4211
+bed_bath_table,DESC,Không đúng mô tả / giao sai,7.290429826644503,4211
+bed_bath_table,MISS,Giao thiếu sản phẩm,8.857753502730944,4211
+health_beauty,PROD,Chất lượng sản phẩm,4.868460840641065,3307
+health_beauty,SHIP,Giao hàng & thời gian,16.873299062594498,3307
+health_beauty,PACK,Đóng gói & tình trạng khi nhận,2.509827638342909,3307
+health_beauty,SELL,Người bán & CSKH,6.6223162987602056,3307
+health_beauty,REFUND,Hoàn tiền & đổi trả,3.991533111581494,3307
+health_beauty,DESC,Không đúng mô tả / giao sai,5.2010885999395216,3307
+health_beauty,MISS,Giao thiếu sản phẩm,7.136377381312367,3307
+sports_leisure,PROD,Chất lượng sản phẩm,4.953238656044337,2887
+sports_leisure,SHIP,Giao hàng & thời gian,17.1804641496363,2887
+sports_leisure,PACK,Đóng gói & tình trạng khi nhận,2.1475580187045376,2887
+sports_leisure,SELL,Người bán & CSKH,6.927606511950121,2887
+sports_leisure,REFUND,Hoàn tiền & đổi trả,4.399030135088327,2887
+sports_leisure,DESC,Không đúng mô tả / giao sai,4.883962590924836,2887
+sports_leisure,MISS,Giao thiếu sản phẩm,7.585729130585382,2887
+computers_accessories,PROD,Chất lượng sản phẩm,7.81831720029784,2686
+computers_accessories,SHIP,Giao hàng & thời gian,17.72151898734177,2686
+computers_accessories,PACK,Đóng gói & tình trạng khi nhận,2.7550260610573343,2686
+computers_accessories,SELL,Người bán & CSKH,8.860759493670885,2686
+computers_accessories,REFUND,Hoàn tiền & đổi trả,5.547282204020849,2686
+computers_accessories,DESC,Không đúng mô tả / giao sai,8.562918838421444,2686
+computers_accessories,MISS,Giao thiếu sản phẩm,8.823529411764707,2686
+furniture_decor,PROD,Chất lượng sản phẩm,7.002801120448179,2499
+furniture_decor,SHIP,Giao hàng & thời gian,16.646658663465384,2499
+furniture_decor,PACK,Đóng gói & tình trạng khi nhận,2.9611844737895154,2499
+furniture_decor,SELL,Người bán & CSKH,7.482993197278912,2499
+furniture_decor,REFUND,Hoàn tiền & đổi trả,4.481792717086835,2499
+furniture_decor,DESC,Không đúng mô tả / giao sai,6.962785114045618,2499
+furniture_decor,MISS,Giao thiếu sản phẩm,12.164865946378551,2499
+watches_gifts,PROD,Chất lượng sản phẩm,8.560945780676722,2453
+watches_gifts,SHIP,Giao hàng & thời gian,15.368935996738687,2453
+watches_gifts,PACK,Đóng gói & tình trạng khi nhận,3.9135752140236444,2453
+watches_gifts,SELL,Người bán & CSKH,7.052588666938443,2453
+watches_gifts,REFUND,Hoàn tiền & đổi trả,5.870362821035466,2453
+watches_gifts,DESC,Không đúng mô tả / giao sai,7.70485120260905,2453
+watches_gifts,MISS,Giao thiếu sản phẩm,4.565837749694253,2453
+housewares,PROD,Chất lượng sản phẩm,6.730351715154146,2303
+housewares,SHIP,Giao hàng & thời gian,14.893617021276595,2303
+housewares,PACK,Đóng gói & tình trạng khi nhận,3.1697785497177597,2303
+housewares,SELL,Người bán & CSKH,6.947459834997829,2303
+housewares,REFUND,Hoàn tiền & đổi trả,5.0369083803734265,2303
+housewares,DESC,Không đúng mô tả / giao sai,5.0369083803734265,2303
+housewares,MISS,Giao thiếu sản phẩm,8.16326530612245,2303
+telephony,PROD,Chất lượng sản phẩm,8.897379912663755,1832
+telephony,SHIP,Giao hàng & thời gian,14.41048034934498,1832
+telephony,PACK,Đóng gói & tình trạng khi nhận,2.4563318777292573,1832
+telephony,SELL,Người bán & CSKH,6.222707423580786,1832
+telephony,REFUND,Hoàn tiền & đổi trả,5.403930131004367,1832
+telephony,DESC,Không đúng mô tả / giao sai,7.368995633187773,1832
+telephony,MISS,Giao thiếu sản phẩm,7.20524017467249,1832
+auto,PROD,Chất lượng sản phẩm,5.026929982046679,1671
+auto,SHIP,Giao hàng & thời gian,14.841412327947337,1671
+auto,PACK,Đóng gói & tình trạng khi nhận,2.154398563734291,1671
+auto,SELL,Người bán & CSKH,6.463195691202872,1671
+auto,REFUND,Hoàn tiền & đổi trả,3.8898862956313582,1671
+auto,DESC,Không đúng mô tả / giao sai,6.463195691202872,1671
+auto,MISS,Giao thiếu sản phẩm,6.523040095751047,1671
+garden_tools,PROD,Chất lượng sản phẩm,3.7467700258397936,1548
+garden_tools,SHIP,Giao hàng & thời gian,15.762273901808785,1548
+garden_tools,PACK,Đóng gói & tình trạng khi nhận,2.260981912144703,1548
+garden_tools,SELL,Người bán & CSKH,7.55813953488372,1548
+garden_tools,REFUND,Hoàn tiền & đổi trả,3.55297157622739,1548
+garden_tools,DESC,Không đúng mô tả / giao sai,3.811369509043928,1548
+garden_tools,MISS,Giao thiếu sản phẩm,9.754521963824288,1548
+cool_stuff,PROD,Chất lượng sản phẩm,6.371562709590879,1491
+cool_stuff,SHIP,Giao hàng & thời gian,13.480885311871226,1491
+cool_stuff,PACK,Đóng gói & tình trạng khi nhận,2.8169014084507045,1491
+cool_stuff,SELL,Người bán & CSKH,5.23138832997988,1491
+cool_stuff,REFUND,Hoàn tiền & đổi trả,3.8229376257545273,1491
+cool_stuff,DESC,Không đúng mô tả / giao sai,5.164319248826291,1491
+cool_stuff,MISS,Giao thiếu sản phẩm,5.23138832997988,1491
+toys,PROD,Chất lượng sản phẩm,6.7090395480225995,1416
+toys,SHIP,Giao hàng & thời gian,15.3954802259887,1416
+toys,PACK,Đóng gói & tình trạng khi nhận,4.025423728813559,1416
+toys,SELL,Người bán & CSKH,5.861581920903955,1416
+toys,REFUND,Hoàn tiền & đổi trả,5.437853107344632,1416
+toys,DESC,Không đúng mô tả / giao sai,5.5790960451977405,1416
+toys,MISS,Giao thiếu sản phẩm,5.720338983050848,1416
