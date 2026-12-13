@@ -1,5 +1,7 @@
 # Customer Review Intelligence Platform
 
+> Website trực tuyến: https://review-intelligence-platform.streamlit.app
+
 Website phân tích review khách hàng, xây dựng từ đồ án *Khoa học dữ liệu ứng dụng*. Dữ liệu huấn luyện và minh họa: bộ dữ liệu công khai Olist Brazilian E-Commerce (Kaggle), review tiếng Bồ Đào Nha.
 Website chỉ **nạp mô hình đã huấn luyện** trong thư mục `models/`, không huấn luyện lại và không cần Google Colab.
 
