@@ -17,11 +17,11 @@ FONT = "Be Vietnam Pro, Inter, Segoe UI, sans-serif"
 
 pio.templates["softblue"] = go.layout.Template(layout=dict(
     font=dict(family=FONT, color=TEXT, size=13),
-    paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+    paper_bgcolor="#FFFFFF", plot_bgcolor="#FFFFFF",
     colorway=[PRIMARY, ACCENT, "#5B8FC7", "#B7D2EC", MIX, NEG, NEU],
     xaxis=dict(gridcolor=GRID, zerolinecolor=BORDER, linecolor=BORDER, tickfont=dict(color=MUTED), title=dict(font=dict(color=MUTED, size=12))),
     yaxis=dict(gridcolor=GRID, zerolinecolor=BORDER, linecolor=BORDER, tickfont=dict(color=MUTED), title=dict(font=dict(color=MUTED, size=12))),
-    margin=dict(l=8, r=8, t=44, b=8), title=dict(font=dict(size=14, color=TEXT), x=0.01, xanchor="left"),
+    margin=dict(l=16, r=20, t=48, b=16), title=dict(font=dict(size=14, color=TEXT), x=0.01, xanchor="left"),
     legend=dict(orientation="h", y=-0.18, x=0, font=dict(color=MUTED, size=12)),
     hoverlabel=dict(bgcolor="#fff", bordercolor=BORDER, font=dict(family=FONT, size=12, color=TEXT)),
     bargap=0.32))
@@ -47,7 +47,7 @@ def page_header(eyebrow, title, subtitle, scope=None):
 
 def section(title, sub=None):
     s = f'<p class="section-sub">{escape(sub)}</p>' if sub else ""
-    st.markdown(f'<div class="section"><h3 class="section-title">{escape(title)}</h3>{s}</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="section"><div class="section-title">{escape(title)}</div>{s}</div>', unsafe_allow_html=True)
 
 
 def kpi(col, label, value, sub="", color=PRIMARY):
