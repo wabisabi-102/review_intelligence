@@ -2,27 +2,26 @@
 
 > Website trực tuyến: https://review-intelligence-platform.streamlit.app
 
-Website phân tích review khách hàng, xây dựng từ đồ án *Khoa học dữ liệu ứng dụng*. Dữ liệu huấn luyện và minh họa: bộ dữ liệu công khai Olist Brazilian E-Commerce (Kaggle), review tiếng Bồ Đào Nha.
+Ứng dụng phân tích phản hồi khách hàng bằng mô hình Machine Learning, xây dựng từ đồ án *Khoa học dữ liệu ứng dụng*. Dữ liệu huấn luyện và minh họa: bộ dữ liệu công khai Olist Brazilian E-Commerce (Kaggle), review tiếng Bồ Đào Nha.
 Website chỉ **nạp mô hình đã huấn luyện** trong thư mục `models/`, không huấn luyện lại và không cần Google Colab.
 
 ## Chức năng
 | Trang | Nội dung |
 |---|---|
-| Dashboard | Phân bố cảm xúc theo nội dung, khía cạnh được nhắc tới, tỷ lệ khen/chê, xu hướng phàn nàn theo tháng |
-| Review Prediction | Phân tích 1 review hoặc file CSV: cảm xúc tổng thể, khía cạnh, cảm xúc từng khía cạnh, độ tin cậy, cảnh báo số sao trái ngược nội dung; hỗ trợ tiếng Việt/Anh qua dịch máy |
-| Customer Review Analysis | Vấn đề nên ưu tiên, tần suất và tỷ lệ khen/chê từng khía cạnh, từ khóa, review đại diện, theo danh mục |
-| Data Analysis | Đơn hàng/doanh thu theo tháng, giao trễ và điểm đánh giá, danh mục, bang |
+| Phân tích review (trang chính) | Nhập 1 review (tiếng Bồ Đào Nha, Việt hoặc Anh) và điểm sao: cảm xúc trong nội dung, mức độ hài lòng, khía cạnh được đề cập, cảm xúc từng khía cạnh, cảnh báo điểm sao không khớp nội dung. Phân tích hàng loạt từ file CSV |
+| Tổng quan | Quy mô dữ liệu, phân bố điểm sao, cảm xúc trong nội dung, phát hiện nổi bật, thời gian giao hàng và mức độ hài lòng |
+| Phân tích phản hồi | Khía cạnh được đề cập, tỷ lệ tích cực / tiêu cực theo khía cạnh, vấn đề được phản ánh nhiều nhất, xu hướng theo tháng, giao đúng hạn và giao trễ, danh mục sản phẩm, từ khóa đặc trưng |
 
 ## Cấu trúc
 ```
 review_intelligence/
 ├── app/
 │   ├── app.py                 # điểm chạy chính, thanh điều hướng
-│   ├── views/                 # 4 trang: dashboard, prediction, analysis, data_analysis
-│   ├── components/ui.py       # banner, thẻ KPI, theme Plotly
+│   ├── views/                 # 3 trang: prediction (Phân tích review), dashboard (Tổng quan), analysis (Phân tích phản hồi)
+│   ├── components/ui.py       # tiêu đề trang, thẻ số liệu, theme Plotly
 │   ├── utils/model.py         # nạp mô hình, hàm dự đoán
 │   ├── utils/translate.py     # nhận diện ngôn ngữ + dịch sang tiếng Bồ Đào Nha
-│   ├── assets/style.css       # giao diện xanh mint / trắng / kem
+│   ├── assets/style.css       # giao diện Soft Blue, font Be Vietnam Pro
 │   ├── data/                  # bảng tổng hợp cho dashboard (tạo từ notebook, không chứa dữ liệu gốc)
 │   ├── review_nlp.py          # logic phân tích khía cạnh/cảm xúc (dùng chung với notebook)
 │   └── text_utils.py          # hàm chuẩn hóa văn bản (dùng chung với notebook)
@@ -45,7 +44,7 @@ streamlit run app/app.py
 3. Website chạy độc lập với Colab; khi tắt Colab, link vẫn hoạt động.
 
 ## Cập nhật website
-Chạy lại notebook (Câu 3.8 và Câu 4) rồi chạy Cell 4.5–4.6 tạo và tải `review_intelligence_web.zip`; upload các file thay đổi lên repo này (Add file → Upload files), Streamlit Cloud tự triển khai lại sau vài phút.
+Mã nguồn giao diện được phát triển trực tiếp trong repo này. Khi chạy lại notebook (Câu 3.8) để cập nhật mô hình hoặc bảng tổng hợp, chỉ cần upload các file trong `models/` và `app/data/` thay đổi; Streamlit Cloud tự triển khai lại sau khoảng 1 phút.
 
 ## Lưu ý
 - Dịch tiếng Việt/Anh dùng `deep-translator` (Google Translate, dự phòng MyMemory; không cần API key). Khi dịch lỗi, website báo và vẫn cho phân tích review tiếng Bồ Đào Nha. Kết quả qua dịch máy chưa được kiểm chứng độ chính xác.
