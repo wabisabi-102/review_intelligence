@@ -1,4 +1,4 @@
-/* ===== Olist Review Insight - mint / white / cream theme ===== */
+/* ===== Customer Review Intelligence Platform - mint / white / cream theme ===== */
 :root {
   --mint: #3EB489; --mint-dark: #1F7A5C; --mint-deep: #145A44; --mint-light: #E7F6EF; --mint-soft: #CDEFE0;
   --cream: #FBF7EF; --beige: #F2EADB; --ink: #1E3A33; --muted: #6B7F78; --red: #D9665B; --amber: #E0A23B;
@@ -38,9 +38,9 @@ section[data-testid="stSidebar"] [role="radiogroup"] label > div > div:first-chi
   transition: transform .2s ease, box-shadow .2s ease; height: 100%; }
 .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 .kpi-label { color: var(--muted); font-size: .82rem; margin-bottom: .25rem; }
-.kpi-value { font-size: 1.65rem; font-weight: 700; color: var(--mint-deep); line-height: 1.15; }
+.kpi-value { white-space: nowrap; font-size: clamp(1.2rem, 1.8vw, 1.65rem); font-weight: 700; color: var(--mint-deep); line-height: 1.15; }
 .kpi-sub { font-size: .78rem; color: var(--muted); margin-top: .2rem; }
-.kpi-icon { float: right; font-size: 1.3rem; background: var(--mint-light); border-radius: 10px; width: 38px; height: 38px; display: grid; place-items: center; }
+.kpi-icon { margin-bottom: .5rem; font-size: 1.3rem; background: var(--mint-light); border-radius: 10px; width: 38px; height: 38px; display: grid; place-items: center; }
 .section-title { font-size: 1.15rem; font-weight: 700; color: var(--mint-deep); margin: 1.4rem 0 .6rem; display: flex; align-items: center; gap: .5rem; }
 .section-title::before { content: ""; width: 6px; height: 20px; background: var(--mint); border-radius: 4px; display: inline-block; }
 .chart-card { background: #fff; border-radius: var(--radius); padding: .6rem .8rem .2rem; box-shadow: var(--shadow); border: 1px solid #EEF4F1; margin-bottom: 1rem; }
@@ -74,3 +74,7 @@ section[data-testid="stSidebar"] [role="radiogroup"] label > div > div:first-chi
 .stTabs [aria-selected="true"] { background: var(--mint) !important; color: #fff !important; }
 div[data-testid="stDataFrame"] { border-radius: 12px; overflow: hidden; }
 footer { visibility: hidden; }
+
+/* Responsive: man hinh hep (laptop nho, may tinh bang, dien thoai) */
+@media (max-width: 1200px) { .card { padding: .9rem .95rem; } .prio { flex-direction: column; gap: .5rem; } }
+@media (max-width: 640px) { .hero { padding: 1.3rem 1.2rem; border-radius: 18px; } .hero h1 { font-size: 1.4rem; } .block-container { padding-left: 1rem; padding-right: 1rem; } }
