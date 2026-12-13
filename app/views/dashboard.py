@@ -36,7 +36,7 @@ def render():
                                    marker_color=[STAR_GROUP_COLOR[int(v)] for v in s.review_score],
                                    text=[f"{p:.1f}%" for p in pct], textposition="outside", cliponaxis=False,
                                    hovertemplate="%{x}: %{y:,} review<extra></extra>"))
-            fig.update_layout(yaxis=dict(title="Số review", tickformat=","), margin=dict(t=20))
+            fig.update_layout(yaxis=dict(title="Số review", tickformat=","), margin=dict(t=28))
             chart(fig, 330)
     with b:
         section("Cảm xúc trong nội dung review", "Do mô hình phân tích từ văn bản, không dựa vào điểm sao")
@@ -47,7 +47,7 @@ def render():
                                hovertemplate="%{label}: %{value:,} review (%{percent})<extra></extra>"))
         fig.update_layout(annotations=[dict(text=f"<b>{int(s.n.sum()):,}</b><br><span style='font-size:12px;color:{MUTED}'>review có nội dung</span>",
                                             showarrow=False, font_size=17)],
-                          legend=dict(orientation="v", y=0.5, x=1.02, yanchor="middle"), margin=dict(t=20, l=8, r=8))
+                          legend=dict(orientation="h", y=-0.08, x=0.5, xanchor="center"), margin=dict(t=24, l=16, r=16, b=24))
         chart(fig, 330)
 
     section("Phát hiện nổi bật")
