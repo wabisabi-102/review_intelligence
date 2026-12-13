@@ -69,10 +69,14 @@ def prob_bars(proba, label):
 def show_result(r):
     res, stars = r["res"], r["res"]["stars"]
     label = res["sentiment"]
-    conf = res["sentiment_proba"].get(label, max(res["sentiment_proba"].values()))
-    st.markdown(f'<div class="card"><div class="result-label">Cảm xúc trong nội dung</div>'
+    proba = res["sentiment_proba"]
+    if label == max(proba, key=proba.get):
+        how = f"độ tin cậy {proba[label]:.0%}"
+    else:   # nhãn cuối được điều chỉnh theo cảm xúc các khía cạnh (review_nlp.combine_overall)
+        how = "kết luận từ cảm xúc của các khía cạnh bên dưới"
+    st.markdown(f'<div class="card" style="margin-bottom:.8rem"><div class="result-label">Cảm xúc trong nội dung</div>'
                 f'<div class="result-big {label}">{escape(res["sentiment_vi"])}</div>'
-                f'<div class="result-meta">{SENT_HINT[label]} · độ tin cậy {conf:.0%}</div>'
+                f'<div class="result-meta">{SENT_HINT[label]} · {how}</div>'
                 f'<div style="margin-top:1rem">{prob_bars(res["sentiment_proba"], label)}</div></div>', unsafe_allow_html=True)
 
     a, b = st.columns(2, gap="small")
